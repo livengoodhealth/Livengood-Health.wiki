@@ -26,4 +26,4 @@ Beginning your wellness program with Treatment in Mesa will start with a thoroug
 
 **End-Note**
 
-[AviClear Treatment of Mesa](https://livengoodhealth.com/) has a multifaceted to health and wellness, which is a fusion of cutting-edge medical science with the best of natural therapies. Whether you are dealing with autoimmune diseases, chronic pains or hormonal imbalances, our role is to walk with you for the best health and optimal wellness. Let's begin this journey together. Start right now with the Treatment in Mesa towards a healthier and happier you.
+[**AviClear Treatment of Mesa**](https://livengoodhealth.com/) has a multifaceted to health and wellness, which is a fusion of cutting-edge medical science with the best of natural therapies. Whether you are dealing with autoimmune diseases, chronic pains or hormonal imbalances, our role is to walk with you for the best health and optimal wellness. Let's begin this journey together. Start right now with the Treatment in Mesa towards a healthier and happier you.
