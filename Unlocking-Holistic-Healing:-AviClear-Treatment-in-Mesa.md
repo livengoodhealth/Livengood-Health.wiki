@@ -18,7 +18,7 @@ On a chronic basis, pain can affect so much the quality of your life, so even th
  
 **Hormone Regulation and Balance:**
 
-Hormonal imbalances can do amazing kind of damage to your health, making you feel fatigued, gaining weight, being moody and experiencing so much more. [AviClear](https://livengoodhealth.com/holistic-health-and-acne-treatment-in-phoenix-metro-valley-aviclear-and-more) is a hormone regulation specialist which performs a blended treatment of hormone therapy and natural means like dietary adjustments, supplements, and stress management techniques. The essence is in its restoring the hormonal balance which consequently leads to increased energy levels, focus, and clarity. It, in essence, helps you feel more energized, focused, and emotionally stable. 
+Hormonal imbalances can do amazing kind of damage to your health, making you feel fatigued, gaining weight, being moody and experiencing so much more. [**AviClear**](https://livengoodhealth.com/holistic-health-and-acne-treatment-in-phoenix-metro-valley-aviclear-and-more) is a hormone regulation specialist which performs a blended treatment of hormone therapy and natural means like dietary adjustments, supplements, and stress management techniques. The essence is in its restoring the hormonal balance which consequently leads to increased energy levels, focus, and clarity. It, in essence, helps you feel more energized, focused, and emotionally stable. 
 
 **Your Journey to Wellness with AviClear:**
 
